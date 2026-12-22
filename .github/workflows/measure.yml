@@ -2,6 +2,9 @@
 # The numbers the article quotes come from this workflow's logs and the JSON it uploads.
 name: measure
 on:
+  push:
+    branches: [main]
+    paths: ['src/**', 'suites/**', 'scripts/**', 'package-lock.json', '.github/workflows/measure.yml']
   workflow_dispatch:
     inputs:
       rounds:
@@ -18,7 +21,7 @@ jobs:
         with:
           node-version-file: .nvmrc
       - run: npm ci
-      - run: node scripts/timing.ts ${{ inputs.rounds }}
+      - run: node scripts/timing.ts ${{ inputs.rounds || '5' }}
       - uses: actions/upload-artifact@v4
         with:
           name: timing
