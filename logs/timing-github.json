@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-22T23:40:00.851Z",
+  "machine": "AMD EPYC 7763 64-Core Processor (4 vCPU)",
+  "runner": "GitHub Actions ubuntu24",
+  "node": "v24.22.3",
+  "rounds": 5,
+  "medianMs": {
+    "jest cold": 2526,
+    "jest warm": 2320,
+    "jest unit cold": 918,
+    "jest unit warm": 716,
+    "vitest cold": 2444,
+    "vitest warm": 2451,
+    "vitest unit cold": 737,
+    "vitest unit warm": 726,
+    "postgres alone": 692
+  },
+  "samplesMs": {
+    "jest cold": [
+      2533,
+      2574,
+      2526,
+      2509,
+      2494
+    ],
+    "jest warm": [
+      2333,
+      2320,
+      2359,
+      2311,
+      2308
+    ],
+    "jest unit cold": [
+      928,
+      926,
+      911,
+      918,
+      918
+    ],
+    "jest unit warm": [
+      721,
+      718,
+      715,
+      713,
+      716
+    ],
+    "vitest cold": [
+      2499,
+      2433,
+      2498,
+      2444,
+      2424
+    ],
+    "vitest warm": [
+      2451,
+      2439,
+      2455,
+      2454,
+      2423
+    ],
+    "vitest unit cold": [
+      786,
+      737,
+      740,
+      737,
+      730
+    ],
+    "vitest unit warm": [
+      730,
+      723,
+      761,
+      726,
+      726
+    ],
+    "postgres alone": [
+      692,
+      740,
+      698,
+      676,
+      677
+    ]
+  }
+}

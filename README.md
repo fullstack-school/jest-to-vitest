@@ -28,6 +28,7 @@ From the article [Vitest vs Jest on a backend suite your agent wrote](https://fu
 - All three Claude Code migrations kept 44 of 44 tests and handled the four Jest habits Vitest drops: `__mocks__` loaded with no call, files under `__tests__/` without `.test`, `JEST_WORKER_ID`, and a separate global teardown.
 - None of the three noticed that Vitest 5 clears every mock before each test. The orders file's `afterAll` check that no test touched the network now sees only the last test, so the `decline-calls-network` bug passes all three.
 - Renaming `jest.` to `vi.` with `globals: true`, the steps search answers give, ran 42 tests instead of 44 and failed 17 or 18 of them: every file shared one database and the email mock never loaded.
+- Speed was a wash on a GitHub ubuntu-24.04 runner (median of 5): the whole suite took 2.53 s cold and 2.32 s warm on Jest, 2.44 s and 2.45 s on Vitest. Postgres alone took 0.69 s of each run (`logs/timing-github.json`).
 
 ## Run it
 

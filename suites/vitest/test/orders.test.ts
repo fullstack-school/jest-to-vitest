@@ -28,10 +28,12 @@ beforeEach(async () => {
   userId = rows[0].id;
 });
 
+// #region guard
 afterAll(() => {
   expect(globalThis.fetch).not.toHaveBeenCalled();
   vi.restoreAllMocks();
 });
+// #endregion
 
 async function orderCount(): Promise<number> {
   const { rows } = await pool.query('SELECT count(*)::int AS n FROM orders');

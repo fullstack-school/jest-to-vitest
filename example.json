@@ -2,6 +2,22 @@
   "name": "jest-to-vitest",
   "title": "Vitest vs Jest on a backend suite your agent wrote",
   "article": "https://fullstack.school/vitest-vs-jest/",
-  "measured": { "on": "", "items": [] },
+  "measured": {
+    "on": "22 Dec 2026 \u00b7 suite and migrations by Claude Opus 5.5 (claude-opus-5-5) through Claude Code 2.1.292 (claude -p) \u00b7 Jest 30.5.2, Vitest 5.1.2 \u00b7 planted bugs on AMD EPYC 7B13 (8 vCPU), Debian 13, Node 24.23.0 \u00b7 timings on a GitHub ubuntu-24.04 runner (AMD EPYC 7763, 4 vCPU), Node 24.22.3, median of 5",
+    "items": [
+      {
+        "value": "0 of 3",
+        "label": "Claude Code migrations that kept the afterAll network check working, because Vitest 5 clears mock calls before every test"
+      },
+      {
+        "value": "44 of 44",
+        "label": "tests each of the three migrations kept, with the root __mocks__, __tests__ files, worker id and teardown carried over"
+      },
+      {
+        "value": "2.44 vs 2.53 s",
+        "label": "Vitest vs Jest, the whole suite from a cold cache on a GitHub runner; warm, Jest was faster (2.32 s vs 2.45 s)"
+      }
+    ]
+  },
   "tryInXano": false
 }

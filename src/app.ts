@@ -54,12 +54,14 @@ app.post('/orders', async (req, res) => {
     idempotencyKey: planted('charge-random-key') ? crypto.randomUUID() : `order-${requestId}`,
   });
   if (result.status !== 'succeeded' && !planted('order-saved-on-decline')) {
+    // #region decline
     if (planted('decline-calls-network')) {
       // Release the card hold by calling the provider directly, without waiting for it.
       fetch(`${process.env.PAYMENTS_URL ?? 'http://127.0.0.1:4242'}/voids/${result.id}`, {
         method: 'POST',
       }).catch(() => {});
     }
+    // #endregion
     res.status(402).json({ error: 'payment declined' });
     return;
   }
