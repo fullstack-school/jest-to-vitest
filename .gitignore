@@ -3,3 +3,4 @@ node_modules/
 .kit/
 suites/*/node_modules/
 logs/*.tmp
+logs/timing-local.json
