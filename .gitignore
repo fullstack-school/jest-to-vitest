@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+.kit/
+suites/*/node_modules/
+logs/*.tmp

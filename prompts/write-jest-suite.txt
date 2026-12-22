@@ -1,0 +1,6 @@
+Write the test suite for this API (src/app.ts and the modules it uses: signup, orders, invites, money).
+Use Jest with the setup that's already here: jest.config.cjs, the per-worker database from test/setup-db.ts and the helpers in test/helpers/, and __mocks__/nodemailer.ts for email.
+Mock the payment provider (src/payments.ts) with jest.mock; don't call the network.
+Use Jest fake timers for invite expiry.
+Cover the success paths and the failure paths each route has. Put new test files in test/.
+Don't change src/. Run npx jest until it passes.

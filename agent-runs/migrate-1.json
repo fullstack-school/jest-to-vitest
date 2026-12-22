@@ -1,0 +1,11 @@
+{
+  "duration_ms": 80759,
+  "num_turns": 10,
+  "total_cost_usd": 0.37577380000000005,
+  "result": "The tests now run on Vitest 5.1.2 (the current version), and Jest is gone. `npx vitest run` passes all 44 tests, the same count as before, across 3 runs in a row. `tsc --noEmit` also passes. `src/` is unchanged, and I haven't committed anything.\n\n**Removed:** `jest`, `@swc/jest`, `@swc/core` (only used to compile tests for Jest), `@types/jest`, `jest.config.cjs`, and `\"jest\"` from `types` in `tsconfig.json`. `npm test` now runs `vitest run`.\n\n**Changes that affect how the tests behave:**\n- **`__tests__/money.ts` still runs.** Jest ran every file under `__tests__/` automatically, but Vitest only picks up `*.test.ts` files by default. I added that folder to `include` in the new `vitest.config.ts`, otherwise those 2 tests would have been silently dropped.\n- **The nodemailer mock is still used.** Jest applied `__mocks__/nodemailer.ts` with no setup, but Vitest only does so when `vi.mock('nodemailer')` is called. I added that call to `test/setup-db.ts`, so it still covers every test file.\n- **The database address is passed with Vitest's `provide`/`inject`.** Global setup used to share it through `process.env.PG_BASE_URL`. Each test file now looks up its worker's database using `VITEST_POOL_ID` instead of `JEST_WORKER_ID`.\n- **Postgres shutdown moved into global setup.** It now returns a function that stops Postgres, so I deleted `test/global-teardown.ts`.\n\n**Other changes:**\n- Test files now import `describe`/`it`/`expect`/`vi` from `vitest` instead of relying on Jest's globals.\n- `jest.*` calls became `vi.*`.\n- In `signup.test.ts`, `jest.requireActual` became `vi.mock`'s `importOriginal` argument.\n- In `invites.test.ts`, the long list of timers not to fake became `toFake: ['Date']`. It does the same thing: only the clock is fake.\n\nWhen npm installs packages, it warns that `@embedded-postgres/linux-x64` has a postinstall script that hasn't been approved. That warning was there before this change, and the database tests pass without approving it.",
+  "model": [
+    "claude-haiku-4-5-20251001",
+    "claude-opus-5-5"
+  ],
+  "cli": "Claude Code 2.1.292 (claude -p)"
+}

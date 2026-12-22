@@ -1,0 +1,36 @@
+# Times both runners on a GitHub-hosted ubuntu-24.04 runner and reruns every suite once per planted bug.
+# The numbers the article quotes come from this workflow's logs and the JSON it uploads.
+name: measure
+on:
+  workflow_dispatch:
+    inputs:
+      rounds:
+        description: Timing rounds per runner
+        default: '5'
+jobs:
+  timing:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: node scripts/timing.ts ${{ inputs.rounds }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: timing
+          path: logs/timing-github.json
+  planted:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: node scripts/planted.ts && node scripts/report.ts

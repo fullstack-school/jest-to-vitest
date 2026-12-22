@@ -1,0 +1,2 @@
+Migrate this project's tests from Jest to Vitest (the current version). Remove Jest, its config and its types when you're done.
+Keep every test. Don't change src/. Run npx vitest run until it passes.

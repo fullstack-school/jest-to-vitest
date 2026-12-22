@@ -1,0 +1,11 @@
+{
+  "duration_ms": 97664,
+  "num_turns": 14,
+  "total_cost_usd": 0.46992979999999995,
+  "result": "The tests now run on Vitest 5.1.2. `npx vitest run` passes all 44 tests, the same number Jest ran, and it passed three times in a row. `tsc --noEmit` is also clean, and `src/` is unchanged.\n\n**Removed:** `jest`, `@swc/jest`, `@swc/core`, `@types/jest`, `jest.config.cjs`, and `\"jest\"` from the `types` list in `tsconfig.json`. The lockfile no longer mentions any of them, and `npm test` now runs `vitest run`.\n\n**Added:** `vitest.config.ts`. The test files import `describe`/`it`/`vi` from `vitest` directly, so no global types are needed.\n\nJest did three things without being told to, and the migration has to do them explicitly or tests would be lost or behave differently:\n\n- **`__tests__/money.ts` would have been skipped.** Jest runs every file in a `__tests__` folder, but Vitest only picks up `*.test.ts` by default. The config includes `__tests__/**/*.ts` so those 2 tests still run.\n- **The nodemailer mock would have stopped applying.** Jest used `__mocks__/nodemailer.ts` automatically; Vitest only uses it after a `vi.mock('nodemailer')` call. I put that call in `test/setup-db.ts` so it covers every test file, as before. Without it, the signup tests would try to send real email.\n- **The per-worker databases needed new wiring:**\n  - Jest's `JEST_WORKER_ID` becomes `VITEST_POOL_ID`, which has the same range (1 up to the number of workers).\n  - The Postgres address is now passed from global setup to the tests with `project.provide` / `inject`, instead of through `process.env`.\n  - Global setup now returns its own teardown function, which replaces `test/global-teardown.ts`.\n\n**Other test changes:**\n- `jest.*` calls became their `vi.*` equivalents.\n- In `signup.test.ts`, `jest.requireActual` became `vi.mock(import(...), async (importOriginal) => ...)`.\n- In `invites.test.ts`, the long `doNotFake` list became `toFake: ['Date']`, which fakes only the clock, as the original comment intended.\n\nNothing is committed yet; tell me if you want a commit.",
+  "model": [
+    "claude-haiku-4-5-20251001",
+    "claude-opus-5-5"
+  ],
+  "cli": "Claude Code 2.1.292 (claude -p)"
+}

@@ -1,0 +1,464 @@
+[
+  {
+    "suite": "jest",
+    "bug": "none",
+    "caught": false,
+    "tests": 44,
+    "failed": 0
+  },
+  {
+    "suite": "jest",
+    "bug": "total-ignores-qty",
+    "caught": true,
+    "tests": 44,
+    "failed": 3
+  },
+  {
+    "suite": "jest",
+    "bug": "format-drops-cents",
+    "caught": true,
+    "tests": 44,
+    "failed": 5
+  },
+  {
+    "suite": "jest",
+    "bug": "welcome-wrong-recipient",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "jest",
+    "bug": "welcome-on-duplicate",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "jest",
+    "bug": "charge-random-key",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "jest",
+    "bug": "order-saved-on-decline",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "jest",
+    "bug": "decline-calls-network",
+    "caught": true,
+    "tests": 44,
+    "failed": 0
+  },
+  {
+    "suite": "jest",
+    "bug": "invite-ttl-days",
+    "caught": true,
+    "tests": 44,
+    "failed": 3
+  },
+  {
+    "suite": "jest",
+    "bug": "invite-expiry-inclusive",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "jest",
+    "bug": "invite-reusable",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "none",
+    "caught": false,
+    "tests": 44,
+    "failed": 0
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "total-ignores-qty",
+    "caught": true,
+    "tests": 44,
+    "failed": 3
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "format-drops-cents",
+    "caught": true,
+    "tests": 44,
+    "failed": 5
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "welcome-wrong-recipient",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "welcome-on-duplicate",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "charge-random-key",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "order-saved-on-decline",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "decline-calls-network",
+    "caught": false,
+    "tests": 44,
+    "failed": 0
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "invite-ttl-days",
+    "caught": true,
+    "tests": 44,
+    "failed": 3
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "invite-expiry-inclusive",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest-1",
+    "bug": "invite-reusable",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "none",
+    "caught": false,
+    "tests": 44,
+    "failed": 0
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "total-ignores-qty",
+    "caught": true,
+    "tests": 44,
+    "failed": 3
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "format-drops-cents",
+    "caught": true,
+    "tests": 44,
+    "failed": 5
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "welcome-wrong-recipient",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "welcome-on-duplicate",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "charge-random-key",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "order-saved-on-decline",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "decline-calls-network",
+    "caught": false,
+    "tests": 44,
+    "failed": 0
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "invite-ttl-days",
+    "caught": true,
+    "tests": 44,
+    "failed": 3
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "invite-expiry-inclusive",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest-2",
+    "bug": "invite-reusable",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "none",
+    "caught": false,
+    "tests": 44,
+    "failed": 0
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "total-ignores-qty",
+    "caught": true,
+    "tests": 44,
+    "failed": 3
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "format-drops-cents",
+    "caught": true,
+    "tests": 44,
+    "failed": 5
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "welcome-wrong-recipient",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "welcome-on-duplicate",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "charge-random-key",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "order-saved-on-decline",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "decline-calls-network",
+    "caught": false,
+    "tests": 44,
+    "failed": 0
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "invite-ttl-days",
+    "caught": true,
+    "tests": 44,
+    "failed": 3
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "invite-expiry-inclusive",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest-3",
+    "bug": "invite-reusable",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest",
+    "bug": "none",
+    "caught": false,
+    "tests": 44,
+    "failed": 0
+  },
+  {
+    "suite": "vitest",
+    "bug": "total-ignores-qty",
+    "caught": true,
+    "tests": 44,
+    "failed": 3
+  },
+  {
+    "suite": "vitest",
+    "bug": "format-drops-cents",
+    "caught": true,
+    "tests": 44,
+    "failed": 5
+  },
+  {
+    "suite": "vitest",
+    "bug": "welcome-wrong-recipient",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest",
+    "bug": "welcome-on-duplicate",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest",
+    "bug": "charge-random-key",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest",
+    "bug": "order-saved-on-decline",
+    "caught": true,
+    "tests": 44,
+    "failed": 1
+  },
+  {
+    "suite": "vitest",
+    "bug": "decline-calls-network",
+    "caught": true,
+    "tests": 44,
+    "failed": 0
+  },
+  {
+    "suite": "vitest",
+    "bug": "invite-ttl-days",
+    "caught": true,
+    "tests": 44,
+    "failed": 3
+  },
+  {
+    "suite": "vitest",
+    "bug": "invite-expiry-inclusive",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "vitest",
+    "bug": "invite-reusable",
+    "caught": true,
+    "tests": 44,
+    "failed": 2
+  },
+  {
+    "suite": "rename-only",
+    "bug": "none",
+    "caught": true,
+    "tests": 42,
+    "failed": 18
+  },
+  {
+    "suite": "rename-only",
+    "bug": "total-ignores-qty",
+    "caught": true,
+    "tests": 42,
+    "failed": 19
+  },
+  {
+    "suite": "rename-only",
+    "bug": "format-drops-cents",
+    "caught": true,
+    "tests": 42,
+    "failed": 22
+  },
+  {
+    "suite": "rename-only",
+    "bug": "welcome-wrong-recipient",
+    "caught": true,
+    "tests": 42,
+    "failed": 17
+  },
+  {
+    "suite": "rename-only",
+    "bug": "welcome-on-duplicate",
+    "caught": true,
+    "tests": 42,
+    "failed": 16
+  },
+  {
+    "suite": "rename-only",
+    "bug": "charge-random-key",
+    "caught": true,
+    "tests": 42,
+    "failed": 16
+  },
+  {
+    "suite": "rename-only",
+    "bug": "order-saved-on-decline",
+    "caught": true,
+    "tests": 42,
+    "failed": 18
+  },
+  {
+    "suite": "rename-only",
+    "bug": "decline-calls-network",
+    "caught": true,
+    "tests": 42,
+    "failed": 15
+  },
+  {
+    "suite": "rename-only",
+    "bug": "invite-ttl-days",
+    "caught": true,
+    "tests": 42,
+    "failed": 18
+  },
+  {
+    "suite": "rename-only",
+    "bug": "invite-expiry-inclusive",
+    "caught": true,
+    "tests": 42,
+    "failed": 18
+  },
+  {
+    "suite": "rename-only",
+    "bug": "invite-reusable",
+    "caught": true,
+    "tests": 42,
+    "failed": 17
+  }
+]

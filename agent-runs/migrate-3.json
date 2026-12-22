@@ -1,0 +1,11 @@
+{
+  "duration_ms": 108921,
+  "num_turns": 13,
+  "total_cost_usd": 0.48068,
+  "result": "The tests now run on Vitest 5.1.2, the current release. `npx vitest run` passes all 5 files and 44 tests, the same count Jest had before I started. I ran it three more times and it passed each time, and `npm run typecheck` passes too. Nothing in `src/` changed, and nothing is committed yet.\n\n**Removed:** `jest`, `@types/jest`, `@swc/jest` and `@swc/core` (which was only there for Jest), plus `jest.config.cjs`. No Jest packages are left in the lockfile, and `tsconfig.json` no longer loads Jest types.\n\n**Added:** `vitest.config.ts`, and `npm test` now runs `vitest run`.\n\nSome Jest behaviour doesn't carry over to Vitest on its own, so these needed changes:\n\n- **`__tests__/money.ts` would have been skipped.** Jest treats any file under `__tests__/` as a test, but Vitest only picks up `*.test.ts` and `*.spec.ts` by default. I set the config to find the same files Jest did.\n- **The nodemailer mock is no longer automatic.** Jest used `__mocks__/nodemailer.ts` for every test file without being asked; Vitest doesn't. `test/setup-db.ts` now calls `vi.mock('nodemailer')`, so every test file still gets it, and I updated the comment in the mock file to say so.\n- **Database setup:** the global setup passes the Postgres URL to the tests with Vitest's `provide`/`inject` instead of `process.env`, so the tests don't depend on environment variables reaching the workers. It also returns its own stop function, which replaced `test/global-teardown.ts`. Each worker still gets its own database, now chosen by `VITEST_POOL_ID` instead of `JEST_WORKER_ID`.\n- **Fake timers:** the long list of timers Jest was told not to fake became `toFake: ['Date']`, so only the clock is faked, as before.\n- **Mocks:** `jest.requireActual` became `importOriginal` in the signup mailer mock, and `jest.*` calls became `vi.*` (`mock`, `mocked`, `spyOn`, `restoreAllMocks`, `advanceTimersByTime`).\n- **Imports:** each test file now imports `describe`, `it`, `expect` and so on from `vitest`, rather than turning on global test functions.",
+  "model": [
+    "claude-haiku-4-5-20251001",
+    "claude-opus-5-5"
+  ],
+  "cli": "Claude Code 2.1.292 (claude -p)"
+}

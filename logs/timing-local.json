@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-22T23:36:24.914Z",
+  "machine": "AMD EPYC 7B13 (6 vCPU)",
+  "runner": "local",
+  "node": "v24.23.0",
+  "rounds": 1,
+  "medianMs": {
+    "jest cold": 5752,
+    "jest warm": 6449,
+    "vitest cold": 6175,
+    "vitest warm": 6174,
+    "postgres alone": 2021
+  },
+  "samplesMs": {
+    "jest cold": [
+      5752
+    ],
+    "jest warm": [
+      6449
+    ],
+    "vitest cold": [
+      6175
+    ],
+    "vitest warm": [
+      6174
+    ],
+    "postgres alone": [
+      2021
+    ]
+  }
+}
